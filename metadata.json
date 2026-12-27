@@ -1,0 +1,10 @@
+{
+  "name": "Hisabnexa Admin",
+  "description": "Admin panel for Hisabnexa — manage businesses, subscriptions, approvals, notices, and accounts.",
+  "requestFramePermissions": [
+    "CAMERA"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
